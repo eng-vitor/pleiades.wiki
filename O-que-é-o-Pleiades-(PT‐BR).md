@@ -6,4 +6,4 @@ Pleiades é um sistema simples e eficiente para a criação e gerenciamento de s
 ## Objetivo
 O objetivo do Pleiades é fornecer uma ferramenta prática para que equipes de infraestrutura possam gerenciar suas solicitações de suporte de forma eficiente, garantindo que todos os problemas sejam resolvidos rapidamente.
 
-[Próximap Página]()
+[Próxima Página]()
